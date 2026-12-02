@@ -1,0 +1,9 @@
+{
+  "description": "Generic patterns used only to withhold a section from any AI repair request. They are never used to report or store matched values.",
+  "secret_patterns": [
+    {"id": "private-key-block", "regex": "-----BEGIN [A-Z ]{0,20}PRIVATE KEY-----"},
+    {"id": "access-key-id", "regex": "\\bAKIA[0-9A-Z]{16}\\b"},
+    {"id": "bearer-header", "regex": "\\bBearer\\s+[A-Za-z0-9._~+/-]{20,}"},
+    {"id": "credential-assignment", "regex": "\\b(?:api[_-]?key|access[_-]?token|passwd|password)\\s*[:=]\\s*\\S{8,}"}
+  ]
+}

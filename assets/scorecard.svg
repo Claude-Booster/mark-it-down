@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Measured results scorecard">
+  <title>Measured results</title>
+  <rect width="1200" height="300" fill="#ffffff"/>
+  <g font-family="Verdana, sans-serif" text-anchor="middle">
+    <rect x="30" y="40" width="270" height="200" rx="14" fill="#14213d"/>
+    <text x="165" y="130" font-size="64" font-weight="700" fill="#fca311">184</text>
+    <text x="165" y="175" font-size="20" fill="#ffffff">offline tests run</text>
+    <text x="165" y="205" font-size="16" fill="#e5e5e5">183 pass, 1 skipped</text>
+    <rect x="330" y="40" width="270" height="200" rx="14" fill="#14213d"/>
+    <text x="465" y="130" font-size="64" font-weight="700" fill="#fca311">0</text>
+    <text x="465" y="175" font-size="20" fill="#ffffff">static scan score</text>
+    <text x="465" y="205" font-size="16" fill="#e5e5e5">SAFE, complete, no baseline</text>
+    <rect x="630" y="40" width="270" height="200" rx="14" fill="#14213d"/>
+    <text x="765" y="130" font-size="64" font-weight="700" fill="#fca311">8</text>
+    <text x="765" y="175" font-size="20" fill="#ffffff">formats converted</text>
+    <text x="765" y="200" font-size="15" fill="#e5e5e5">txt md html csv</text>
+    <text x="765" y="222" font-size="15" fill="#e5e5e5">json xml docx pdf</text>
+    <rect x="930" y="40" width="240" height="200" rx="14" fill="#14213d"/>
+    <text x="1050" y="130" font-size="64" font-weight="700" fill="#fca311">0</text>
+    <text x="1050" y="175" font-size="20" fill="#ffffff">LLM scan findings</text>
+    <text x="1050" y="205" font-size="16" fill="#e5e5e5">SAFE, 100% coverage</text>
+  </g>
+</svg>

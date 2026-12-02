@@ -1,0 +1,55 @@
+# Conservative, non-secret defaults. Parsed by a restricted built-in reader:
+# two-space nesting, scalars, and inline lists only. Unknown keys are rejected.
+# No endpoints, keys, or credentials belong in this file.
+allowed_input_roots: ["."]
+allowed_output_roots: ["."]
+max_input_bytes: 104857600
+max_pages: 1000
+max_output_bytes: 104857600
+max_archive_members: 0
+max_container_members: 10000
+max_expansion_ratio: 100
+max_expanded_bytes: 524288000
+overwrite: never
+extract_images: false
+emit_manifest: true
+min_main_content_chars: 80
+network:
+  enabled: false
+  allowed_domains: []
+  https_only: true
+  allowed_ports: [443]
+  max_redirects: 0
+  connect_timeout_seconds: 5
+  total_timeout_seconds: 20
+  max_response_bytes: 10485760
+ocr:
+  enabled: false
+  languages: []
+  max_workers: 1
+  max_memory_mb: 2048
+  max_seconds: 300
+ai:
+  enabled: false
+  provider_alias: ""
+  region: ""
+  model_alias: ""
+  retention: "none"
+  max_requests: 12
+  max_input_tokens_per_request: 4000
+  max_output_tokens_per_request: 1500
+  max_input_tokens_per_document: 20000
+  max_output_tokens_per_document: 8000
+cache:
+  enabled: false
+  ttl_seconds: 0
+  allow_sensitive: false
+quality:
+  max_replacement_char_ratio: 0.01
+  max_single_char_line_ratio: 0.3
+  min_text_coverage: 0.9
+  max_duplicate_block_ratio: 0.5
+  max_table_columns: 50
+  max_table_rows: 1000
+max_work_units: 5000000
+max_seconds: 60

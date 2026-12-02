@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mark It Down banner">
+  <title>Mark It Down</title>
+  <rect width="1200" height="300" fill="#14213d"/>
+  <rect x="40" y="40" width="220" height="220" rx="24" fill="#fca311"/>
+  <path d="M80 210 V110 L120 160 L160 110 V210 M200 140 V210 M170 180 L200 212 L230 180" fill="none" stroke="#14213d" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="130" font-family="Georgia, serif" font-size="68" font-weight="700" fill="#ffffff">Mark It Down</text>
+  <text x="302" y="182" font-family="Verdana, sans-serif" font-size="26" fill="#e5e5e5">Documents and approved webpages to clean Markdown</text>
+  <text x="302" y="228" font-family="Verdana, sans-serif" font-size="20" fill="#fca311">Local first. Deterministic first. AI only when a quality rule says so.</text>
+</svg>

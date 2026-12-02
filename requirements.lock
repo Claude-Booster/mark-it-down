@@ -1,0 +1,8 @@
+# Intentionally empty: the baseline skill has no third-party runtime dependencies.
+# Python 3.12 or 3.13 standard library only.
+#
+# Not met: optional adapters (MarkItDown, Trafilatura, Docling) are unpinned because
+# exact versions and content hashes must be generated against an approved registry,
+# which was not possible offline. No version or hash has been invented here.
+# To enable an adapter: resolve it with a hash-generating tool, record every transitive
+# requirement with --hash entries, then review with an OSV and license scan.

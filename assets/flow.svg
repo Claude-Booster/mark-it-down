@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Mark It Down workflow">
+  <title>Mark It Down workflow</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#555555"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="440" fill="#ffffff"/>
+  <g font-family="Verdana, sans-serif" font-size="15" text-anchor="middle">
+    <rect x="20" y="40" width="210" height="70" rx="10" fill="#14213d"/><text x="125" y="80" fill="#ffffff">Validate path or URL</text>
+    <rect x="260" y="40" width="210" height="70" rx="10" fill="#14213d"/><text x="365" y="80" fill="#ffffff">Sniff bytes</text>
+    <rect x="500" y="40" width="210" height="70" rx="10" fill="#14213d"/><text x="605" y="80" fill="#ffffff">Deterministic adapter</text>
+    <rect x="740" y="40" width="210" height="70" rx="10" fill="#14213d"/><text x="845" y="80" fill="#ffffff">Canonical Markdown</text>
+    <rect x="980" y="40" width="200" height="70" rx="10" fill="#fca311"/><text x="1080" y="80" fill="#14213d">Quality gate</text>
+    <path d="M230 75 H258" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M470 75 H498" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M710 75 H738" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M950 75 H978" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1080 110 V150" stroke="#555555" stroke-width="3" fill="none"/>
+    <path d="M1080 150 H150" stroke="#555555" stroke-width="3" fill="none"/>
+    <path d="M150 150 V198" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M450 150 V198" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M750 150 V198" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1050 150 V198" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="20" y="200" width="260" height="70" rx="10" fill="#2a9d8f"/><text x="150" y="240" fill="#ffffff">Pass: lint, atomic write</text>
+    <rect x="320" y="200" width="260" height="70" rx="10" fill="#457b9d"/><text x="450" y="240" fill="#ffffff">One deterministic fallback</text>
+    <rect x="620" y="200" width="260" height="70" rx="10" fill="#e76f51"/><text x="750" y="232" fill="#ffffff">Flagged block: optional</text><text x="750" y="252" fill="#ffffff">repair hook, default off</text>
+    <rect x="920" y="200" width="260" height="70" rx="10" fill="#6d6875"/><text x="1050" y="240" fill="#ffffff">Fail closed, stable code</text>
+    <path d="M150 270 V338" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M450 270 V338" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M750 270 V338" stroke="#555555" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+    <rect x="20" y="340" width="1160" height="70" rx="10" fill="#f1f1f1" stroke="#999999"/>
+    <text x="600" y="382" font-size="16" fill="#222222">Manifest: hashes, route, warning codes, token counts. No source text.</text>
+  </g>
+</svg>
